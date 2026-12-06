@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+     <meta charset="UTF-8">
+     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <title>Online Portfolio</title>
+     <link rel="stylesheet" href="css/style.css">
+     <link rel="stylesheet" href="css/tablet.css">
+
+     <link rel="preconnect" href="https://fonts.googleapis.com">
+     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+     <link href="https://fonts.googleapis.com/css2?family=Mozilla+Headline:wght@200..700&family=Nata+Sans:wght@100..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Titillium+Web:ital,wght@0,200;0,300;0,400;0,600;0,700;0,900;1,200;1,300;1,400;1,600;1,700&display=swap" rel="stylesheet">
+</head>
+<body>
+     <div id="top"></div>
+     <header>
+          <div class="header-logo">
+               <img src="images/logo.jpg" alt="logo" title="logo" class="logo">
+          </div>
+          <div class="title">
+               <h1>Harshit Pathak</h1>
+               <p>Web Design | Game Dev | Creative Learner</p>
+          </div>
+
+          <hr class="line">
+          <nav class="navigation">
+               <a href="index.html" style="color:#74f5fc;">About Me</a>
+               <a href="html/skills.html">Skills</a>
+               <a href="html/projects.html">Projects</a>
+               <a href="html/resume.html">Resume</a>
+               <a href="html/contact.html">Contact</a>
+          </nav>
+     </header>
+
+     <div class="ab-sec">
+          <h1 class="headings" style="color: #1B4965;">About Me </h1>
+          <div class="about">
+               <div class="about-container">
+                    <div class="about-intro">
+                         <h3 class="sub-headings">Introduction</h3>
+                         <p class="abtext">
+                              I’m Harshit Pathak, a student currently pursuing my Bachelor’s in Computer Applications (BCA) at Amrapali University, formerly known as the Amrapali Group of Institutes. My academic path has been one of steady growth and determination — completing my 10th grade with 75% during the challenging COVID batch, followed by securing over 90% in my 12th under the Uttarakhand Board (UBSE).
+                              <br>
+                              From the classroom to the computer lab, I have always valued learning as a continuous process — exploring concepts deeply, asking questions, and connecting theory with real-world applications. This mindset has helped me navigate my education with a focus on both understanding and applying knowledge.
+                         </p>
+                    </div>
+                    <div class="about-info">
+                         <div class="image-container-about">
+                              <img src="images/profile-pic.png" class="img">
+                         </div>
+                         <section class="sectionabout">
+                              <ul>
+                                   <li><strong>Name:</strong> Harshit Pathak</li>
+                                   <li><strong>Age:</strong> <span id="age"></span> years</li>
+                                   <li><strong>Date of Birth:</strong> September 2005</li>
+                                   <li><strong>Education:</strong>  
+                                        <ul>
+                                             <li>10th – 75% (UBSE, Uttarakhand Board)</li>
+                                             <li>12th – 90% (UBSE, Uttarakhand Board)</li>
+                                             <li>Currently pursuing BCA at Amrapali University</li>
+                                        </ul>
+                                   </li>
+                                   <li><strong>Location:</strong> Uttarakhand, India</li>
+                              </ul>
+                         </section>
+                    </div>
+               </div>
+               <div>
+                    <h3 class="sub-headings">Beyond Academics</h3>
+                    <p class="abtext">
+                         Outside the academic sphere, my curiosity has always been my strongest trait. My name, Harshit Pathak, literally translates to “Cheerful Scholar” — and in many ways, it perfectly reflects who I am. From a young age, I was fascinated by science — especially astronomy, cosmology, and the mysteries of the universe. Equally, I was drawn to computers and anything that worked with logic.
+                         <br>
+                         As a child, I wasn’t satisfied with just playing with toys; I wanted to understand how they worked. Building blocks intrigued me, but so did dismantling motor cars or toy guns just to see the mechanisms inside. That same hands-on curiosity also fuels my passion for gaming and game development. I’ve always loved exploring immersive virtual worlds, but even more, I enjoy learning how those worlds are built — the art, the code, and the logic that make them come alive.
+                         <br>
+                         This mix of wonder for the universe, fascination for technology, and creativity in gaming has shaped how I approach learning and problem-solving — with a blend of imagination, analysis, and the drive to explore what lies beneath the surface.
+                    </p>
+                    <a class="sbutton" style="margin-top: 2rem;margin-bottom: 0rem;" href="html/skills.html">My Skills</a>
+               </div>
+          </div>
+     </div>
+
+     <footer>
+          <p style="margin-top: 1rem;">
+               &copy;2025 Harshit Pathak. All rights reserved.
+          </p>
+
+          <div class="links">
+               <a href="html/readme.html">Privacy Policy</a>
+               <a href="html/readme.html">Terms of Services</a>
+               <a href="mailto:pathakharshit531@email.com">Contact</a>
+          </div>
+          <a href="#top" class="scroll-top">Back To Top</a>
+     </footer>
+
+     <script>
+     function calculateAge(birthDate) {
+        const today = new Date();
+        let age = today.getFullYear() - birthDate.getFullYear();
+        const monthDiff = today.getMonth() - birthDate.getMonth();
+        if (monthDiff < 0 || (monthDiff === 0 && today.getDate() < birthDate.getDate())) {
+            age--;
+        }
+        return age;
+     }
+     document.getElementById("age").textContent = calculateAge(new Date(2005, 8, 2)); // Month is 0-based
+</script>
+</body>
+</html>
